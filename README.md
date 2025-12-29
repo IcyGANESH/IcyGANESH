@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on: Real-time smart parking systems (PARK_EYE) using Computer Vision and YOLO.<br><br><br>🌱 I’m currently learning: Scalable Cloud-Native Architectures, Dockerized Microservices, and Serverless Solutions.<br><br><br><br><br>👯 I’m looking to collaborate on: Open-source AI/ML projects and AWS Cloud automation tools.<br><br><br>💬 Ask me about: Python, AWS (EC2, S3, Lambda), Computer Vision, and Cybersecurity basics.<br><br><br><br><br>📫 How to reach me: ganeshg17m@gmail.com <br><br><br>⚡ Fun fact: I secured 1st Position in Street Play at IIT Jodhpur's 'Ignus 2025' and I co-lead the NSS Unnati Team!.
+🔭 I’m currently working on: Real-time smart parking systems (PARK_EYE) using Computer Vision and YOLO.<br>🌱 I’m currently learning: Scalable Cloud-Native Architectures, Dockerized Microservices, and Serverless Solutions.<br>👯 I’m looking to collaborate on: Open-source AI/ML projects and AWS Cloud automation tools.<br>💬 Ask me about: Python, AWS (EC2, S3, Lambda), Computer Vision, and Cybersecurity basics.<br><br>📫 How to reach me: ganeshg17m@gmail.com <br><br>⚡ Fun fact: I secured 1st Position in Street Play at IIT Jodhpur's 'Ignus 2025' and I co-lead the NSS Unnati Team!.
 
 
 ## 🌐 Socials:
